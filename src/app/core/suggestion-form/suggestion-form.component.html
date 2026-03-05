@@ -1,0 +1,46 @@
+<div class="form-page">
+  <div class="container">
+    <h2>Create a Suggestion</h2>
+    <form [formGroup]="suggestionForm" (ngSubmit)="onSubmit()">
+      <div class="field">
+        <label>Title</label>
+        <input formControlName="title" />
+        <div class="error" *ngIf="(f['title'].touched || submitted) && f['title'].invalid">
+          <small *ngIf="f['title'].errors?.['required']">Title is required.</small>
+          <small *ngIf="f['title'].errors?.['minlength']">Minimum 5 characters required.</small>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Description</label>
+        <textarea formControlName="description" rows="4"></textarea>
+        <div class="error" *ngIf="(f['description'].touched || submitted) && f['description'].invalid">
+          <small *ngIf="f['description'].errors?.['required']">Description is required.</small>
+          <small *ngIf="f['description'].errors?.['minlength']">Minimum 10 characters required.</small>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Category</label>
+        <select formControlName="category">
+          <option value="">Choose...</option>
+          <option>Événements</option>
+          <option>Technologie</option>
+          <option>Amélioration</option>
+        </select>
+        <div class="error" *ngIf="(f['category'].touched || submitted) && f['category'].invalid">
+          <small>Category is required.</small>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Date</label>
+        <input type="date" formControlName="date" />
+      </div>
+
+      <div class="actions">
+        <button type="submit" [disabled]="suggestionForm.invalid">Submit</button>
+      </div>
+    </form>
+  </div>
+</div>

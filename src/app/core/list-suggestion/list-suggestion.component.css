@@ -1,0 +1,207 @@
+.page {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 16px;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.search {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  outline: none;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 14px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.category {
+  font-size: 12px;
+  color: #2b6cb0;
+  font-weight: 700;
+}
+
+.meta {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin: 6px 0 12px;
+  color: #666;
+  font-size: 13px;
+}
+
+.desc {
+  margin: 0 0 14px;
+  color: #333;
+}
+
+.badge {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 11px;
+  text-transform: uppercase;
+  
+  display: inline-block;
+  margin-bottom: 14px; /* ✅ espace sous le status */
+
+
+}
+
+.badge.acceptee {
+  background: #e6fffa;
+  color: #047857;
+  border: 1px solid #a7f3d0;
+}
+
+.badge.refusee {
+  background: #fee2e2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+}
+
+.badge.en_attente {
+  background: #fef3c7;
+  color: #92400e;
+  border: 1px solid #fde68a;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  border: 1px solid #ddd;
+  background: #fafafa;
+  padding: 10px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.btn.like:hover {
+  transform: translateY(-1px);
+}
+
+.btn.fav:hover {
+  transform: translateY(-1px);
+}
+
+.btn.edit {
+  background-color: #fff3cd;
+  border-color: #ffc107;
+}
+
+.btn.edit:hover {
+  background-color: #ffc107;
+  color: white;
+}
+
+.btn.delete {
+  background-color: #f8d7da;
+  border-color: #dc3545;
+}
+
+.btn.delete:hover {
+  background-color: #dc3545;
+  color: white;
+}
+
+.btn.save {
+  background-color: #d4edda;
+  border-color: #28a745;
+}
+
+.btn.save:hover {
+  background-color: #28a745;
+  color: white;
+}
+
+.btn.cancel {
+  background-color: #f8d7da;
+  border-color: #dc3545;
+}
+
+.btn.cancel:hover {
+  background-color: #dc3545;
+  color: white;
+}
+
+.edit-form {
+  margin-top: 15px;
+  padding: 15px;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.edit-form h4 {
+  margin-top: 0;
+  color: #333;
+}
+
+.input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-family: Arial, sans-serif;
+}
+
+.textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-family: Arial, sans-serif;
+  min-height: 80px;
+}
+
+.edit-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.favorites {
+  margin-top: 22px;
+  border-top: 1px dashed #ddd;
+  padding-top: 12px;
+}
+
+.mini {
+  color: #666;
+  font-size: 12px;
+}
+.favorites {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 2px solid #ddd;
+}
+
+.favorite-card {
+  background-color: #fff8e1;
+  border-left: 5px solid gold;
+}

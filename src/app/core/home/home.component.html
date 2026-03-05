@@ -1,0 +1,12 @@
+<div class="home-container">
+  <h1>Welcome to Campus Ideas</h1>
+  <p>Share and explore ideas from your campus community</p>
+  
+  <button (click)="toggleForm()" class="btn-primary">
+    {{ showForm ? 'Fermer le formulaire' : 'Ajouter une suggestion' }}
+  </button>
+
+  <div *ngIf="showForm" class="form-container">
+    <app-suggestion-form></app-suggestion-form>
+  </div>
+</div>
